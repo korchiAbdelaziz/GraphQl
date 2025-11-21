@@ -1,0 +1,22 @@
+
+
+
+
+type Query{
+    listEtudiants : [Etudiant]
+    getEtudiantById(id:Float):Etudiant
+
+
+}
+type Etudiant{
+    id:Float
+    nom:String
+    prenom:String
+    genre:Genre
+
+}
+
+
+enum Genre{
+    Homme,Femme
+}
